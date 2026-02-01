@@ -1,0 +1,7 @@
+/node_modules/
+*.crx
+*.pem
+*.DS_Store
+/storage
+/debug/
+.env
